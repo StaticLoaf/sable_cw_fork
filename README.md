@@ -13,7 +13,8 @@
 </div>
 </h1>
 
-<p>This is a fork of the original Sable mod, all code and writing beyond this sentence is not my own. - StaticLoaf 
+<p> 
+### This is a fork of the original Sable mod, all code and writing beyond this sentence is not my own. - StaticLoaf 
 
 Sable is an intrusive library mod for Minecraft that adds my take on interactive moving block structures, called "sub-levels". Sub-levels contain normal Minecraft chunks, entities, and block-entities, but exist at a separate dynamic position and orientation within Minecraft levels. My goal is to maximize compatibility, performance, and immersion of interacting with sub-levels, as simply as possible.</p>
 
